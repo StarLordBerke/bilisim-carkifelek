@@ -1,0 +1,6 @@
+{
+  "name": "Bilişim Çarkıfelek",
+  "description": "Bilişim Teknolojileri dersi için akıllı tahta uyumlu interaktif Çarkıfelek ve 3D Bilgi Kartı sınıf oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
