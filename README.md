@@ -3,11 +3,15 @@
 **Bilişim Çarkıfelek**, Bilişim Teknolojileri, Bilgisayar İşletmenliği ve Temel Bilgisayar Okuryazarlığı derslerinde **akıllı tahta, projeksiyon, tablet ve mobil cihazlar** üzerinden sınıfça oynanabilmesi için geliştirilmiş, **%100 tarayıcı tabanlı** (harici sunucu veya veritabanı gerektirmeyen) interaktif bir **Çarkıfelek + 3D Bilgi Kartı (Flashcard)** uygulamasıdır. 🚀
 
 ---
+
 ## 📸 Proje Görselleri ve Arayüz Galerisi
 
 BilişimÇarkı eğitsel mini oyunu, renk psikolojisi ve görsel hiyerarşi kurallarına uygun olarak masaüstü, tablet ve mobil cihazlar için özel olarak geliştirilmiştir:
 
-<a href=""><img align="center" src="" alt="anasayfa" width="1200"/></a>
+<a href=""><img align="center" src="https://github.com/StarLordBerke/bilisim-carkifelek/blob/main/bilisim-carkifelek/img/bilisim-carkifelek-1.png" alt="anasayfa" width="1200"/></a>
+
+<a href=""><img align="center" src="https://github.com/StarLordBerke/bilisim-carkifelek/blob/main/bilisim-carkifelek/img/bilisim-carkifelek-2.png" alt="anasayfa" width="1200"/></a>
+
 ---
 
 ## 🌐 Canlı Demo & Canlıya Alınmış Sürüm (Live Deployment)
